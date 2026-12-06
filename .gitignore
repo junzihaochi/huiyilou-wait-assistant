@@ -1,0 +1,27 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 应用运行时缓存（陪聊/帖子结果缓存，含真实检索内容）----
+.cache/
+
+# ---- 凭据：绝不入库 ----
+.env
+.env.*
+*.secret
+secret.*
+
+# ---- 本地预览与导出产物 ----
+*.log
+.DS_Store
+Thumbs.db
+playwright-report/
+.playwright-mcp/
+node_modules/
+
+# ---- 需要保留的大文件说明 ----
+# static/index.html 体积约 3.8 MB（点位照片以 base64 内嵌），
+# 属于交付的一部分，应当入库存档，不做忽略。

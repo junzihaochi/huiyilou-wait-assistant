@@ -1,0 +1,224 @@
+{
+  "week": 13,
+  "period_table": {
+    "1": [
+      "08:30",
+      "09:10"
+    ],
+    "2": [
+      "09:15",
+      "09:55"
+    ],
+    "3": [
+      "10:15",
+      "10:55"
+    ],
+    "4": [
+      "11:00",
+      "11:40"
+    ],
+    "5": [
+      "11:45",
+      "12:25"
+    ],
+    "6": [
+      "13:30",
+      "14:10"
+    ],
+    "7": [
+      "14:15",
+      "14:55"
+    ],
+    "8": [
+      "15:00",
+      "15:40"
+    ],
+    "9": [
+      "16:00",
+      "16:40"
+    ],
+    "10": [
+      "16:45",
+      "17:25"
+    ],
+    "11": [
+      "19:00",
+      "20:20"
+    ],
+    "12": [
+      "19:00",
+      "20:20"
+    ],
+    "13": [
+      "20:30",
+      "21:45"
+    ],
+    "14": [
+      "20:30",
+      "21:45"
+    ]
+  },
+  "events": [
+    {
+      "weekday": 1,
+      "period_end": 4,
+      "clock": "11:40",
+      "classes": 5,
+      "break_min": 5,
+      "break_kind": "小课间",
+      "rooms": {
+        "汇意楼C101-A": 1,
+        "汇意楼C102": 1,
+        "汇意楼C302": 1,
+        "汇意楼C304": 1,
+        "汇意楼E座二楼阶梯大厅": 1
+      }
+    },
+    {
+      "weekday": 2,
+      "period_end": 4,
+      "clock": "11:40",
+      "classes": 5,
+      "break_min": 5,
+      "break_kind": "小课间",
+      "rooms": {
+        "汇意楼C401-A": 1,
+        "汇意楼C401-B": 1,
+        "汇意楼C401-C": 1,
+        "汇意楼C405": 1,
+        "汇意楼E303": 1
+      }
+    },
+    {
+      "weekday": 2,
+      "period_end": 8,
+      "clock": "15:40",
+      "classes": 3,
+      "break_min": 20,
+      "break_kind": "大课间",
+      "rooms": {
+        "汇意楼C205": 3
+      }
+    },
+    {
+      "weekday": 2,
+      "period_end": 10,
+      "clock": "17:25",
+      "classes": 2,
+      "break_min": 5,
+      "break_kind": "小课间",
+      "rooms": {
+        "汇意楼C504": 1,
+        "汇意楼E303": 1
+      }
+    },
+    {
+      "weekday": 2,
+      "period_end": 12,
+      "clock": "20:20",
+      "classes": 4,
+      "break_min": 10,
+      "break_kind": "晚间大节间隔",
+      "rooms": {
+        "汇意楼C205": 4
+      }
+    },
+    {
+      "weekday": 3,
+      "period_end": 5,
+      "clock": "12:25",
+      "classes": 3,
+      "break_min": 65,
+      "break_kind": "午休",
+      "rooms": {
+        "汇意楼C205": 3
+      }
+    },
+    {
+      "weekday": 3,
+      "period_end": 8,
+      "clock": "15:40",
+      "classes": 3,
+      "break_min": 20,
+      "break_kind": "大课间",
+      "rooms": {
+        "汇意楼C205": 3
+      }
+    },
+    {
+      "weekday": 3,
+      "period_end": 10,
+      "clock": "17:25",
+      "classes": 3,
+      "break_min": 5,
+      "break_kind": "小课间",
+      "rooms": {
+        "汇意楼C101-A": 1,
+        "汇意楼C102": 1,
+        "汇意楼C205": 1
+      }
+    },
+    {
+      "weekday": 3,
+      "period_end": 14,
+      "clock": "21:45",
+      "classes": 4,
+      "break_min": 0,
+      "break_kind": "末节离楼",
+      "rooms": {
+        "汇意楼C301": 4
+      }
+    },
+    {
+      "weekday": 4,
+      "period_end": 4,
+      "clock": "11:40",
+      "classes": 3,
+      "break_min": 5,
+      "break_kind": "小课间",
+      "rooms": {
+        "汇意楼C302": 1,
+        "汇意楼C304": 1,
+        "汇意楼E座二楼阶梯大厅": 1
+      }
+    },
+    {
+      "weekday": 4,
+      "period_end": 5,
+      "clock": "12:25",
+      "classes": 2,
+      "break_min": 65,
+      "break_kind": "午休",
+      "rooms": {
+        "汇意楼B102": 2
+      }
+    },
+    {
+      "weekday": 5,
+      "period_end": 4,
+      "clock": "11:40",
+      "classes": 5,
+      "break_min": 5,
+      "break_kind": "小课间",
+      "rooms": {
+        "汇意楼C401-A": 1,
+        "汇意楼C401-B": 1,
+        "汇意楼C401-C": 1,
+        "汇意楼C405": 1,
+        "汇意楼E303": 1
+      }
+    },
+    {
+      "weekday": 5,
+      "period_end": 10,
+      "clock": "17:25",
+      "classes": 2,
+      "break_min": 5,
+      "break_kind": "小课间",
+      "rooms": {
+        "汇意楼C101-D": 1,
+        "汇意楼C504": 1
+      }
+    }
+  ]
+}
